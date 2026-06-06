@@ -1,0 +1,194 @@
+{
+  "core": {
+    "appName": "FoodBusinessOS"
+  },
+  "common": {
+    "actions": {
+      "create": "ایجاد",
+      "filter": "فیلتر",
+      "save": "ذخیره"
+    },
+    "fields": {
+      "name": "نام",
+      "status": "وضعیت",
+      "updatedAt": "به‌روزرسانی"
+    },
+    "status": {
+      "active": "فعال",
+      "draft": "پیش‌نویس"
+    },
+    "sample": {
+      "primaryRecord": "رکورد اصلی",
+      "secondaryRecord": "رکورد دوم"
+    }
+  },
+  "sharedUi": {
+    "actions": {
+      "cancel": "لغو",
+      "confirm": "تایید",
+      "clearSearch": "پاک کردن جستجو"
+    },
+    "confirmDialog": {
+      "title": "تایید"
+    },
+    "states": {
+      "loading": "در حال بارگذاری",
+      "errorTitle": "خطایی رخ داد",
+      "emptyTitle": "هنوز داده‌ای وجود ندارد",
+      "noRecords": "رکوردی پیدا نشد"
+    },
+    "search": {
+      "placeholder": "جستجو"
+    },
+    "columnSelector": {
+      "placeholder": "ستون‌ها"
+    },
+    "language": {
+      "english": "انگلیسی",
+      "persian": "فارسی"
+    },
+    "theme": {
+      "light": "روشن",
+      "dark": "تاریک",
+      "system": "سیستم"
+    }
+  },
+  "shell": {
+    "header": {
+      "toggleSidebar": "باز و بسته کردن منو",
+      "notifications": "اعلان‌ها"
+    },
+    "footer": {
+      "secureWorkspace": "محیط امن ERP"
+    },
+    "badges": {
+      "beta": "بتا"
+    },
+    "menu": {
+      "dashboard": "داشبورد",
+      "operations": "عملیات",
+      "menuEngine": "موتور منو",
+      "inventory": "انبار",
+      "recipeCosting": "محاسبه بهای دستور پخت",
+      "sales": "فروش",
+      "kitchen": "آشپزخانه",
+      "customers": "مشتریان",
+      "crm": "CRM",
+      "loyalty": "وفاداری",
+      "marketing": "بازاریابی",
+      "finance": "مالی",
+      "accounting": "حسابداری",
+      "cashFlow": "جریان نقدی",
+      "organization": "سازمان",
+      "branches": "شعبه‌ها",
+      "franchise": "فرنچایز",
+      "analytics": "تحلیل‌ها",
+      "bi": "هوش تجاری",
+      "forecasting": "پیش‌بینی",
+      "ai": "هوش مصنوعی",
+      "settings": "تنظیمات",
+      "users": "کاربران",
+      "roles": "نقش‌ها",
+      "permissions": "مجوزها",
+      "subscription": "اشتراک"
+    }
+  },
+  "dashboard": {
+    "title": "داشبورد مدیریتی",
+    "description": "نمای عملیاتی زنده از فروش، مشتریان، انبار و عملکرد هزینه.",
+    "kpis": {
+      "salesToday": "فروش امروز",
+      "revenueToday": "درآمد امروز",
+      "ordersToday": "سفارش‌های امروز",
+      "inventoryAlerts": "هشدارهای انبار",
+      "foodCost": "هزینه غذا",
+      "activeCustomers": "مشتریان فعال"
+    },
+    "trends": {
+      "up": "روند صعودی",
+      "down": "در حال بهبود",
+      "stable": "پایدار",
+      "review": "نیازمند بررسی"
+    }
+  },
+  "templates": {
+    "details": {
+      "title": "جزئیات",
+      "description": "رکورد انتخاب‌شده را بررسی کنید.",
+      "cardTitle": "نمای کلی رکورد"
+    },
+    "form": {
+      "description": "رکورد انتخاب‌شده را ایجاد یا ویرایش کنید.",
+      "cardTitle": "فرم"
+    },
+    "wizard": {
+      "title": "فرآیند مرحله‌ای",
+      "description": "فرآیند راهنمایی‌شده را تکمیل کنید.",
+      "steps": {
+        "basics": "اطلاعات پایه",
+        "review": "بازبینی"
+      }
+    },
+    "report": {
+      "title": "گزارش",
+      "description": "داده‌های عملیاتی فیلترشده را تحلیل کنید."
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "ورود"
+    }
+  },
+  "pages": {
+    "menuEngine": {
+      "categories": {
+        "title": "فهرست دسته‌بندی‌ها",
+        "description": "دسته‌بندی‌های منو را در شعب فعال مدیریت کنید."
+      },
+      "products": {
+        "title": "فهرست محصولات",
+        "description": "محصولات قابل فروش و آیتم‌های منو را مدیریت کنید."
+      },
+      "productCreate": {
+        "title": "ایجاد محصول"
+      },
+      "productEdit": {
+        "title": "ویرایش محصول"
+      },
+      "variants": {
+        "title": "تنوع‌ها",
+        "description": "گروه‌ها و گزینه‌های تنوع محصول را کنترل کنید."
+      },
+      "modifiers": {
+        "title": "افزودنی‌ها",
+        "description": "افزودنی‌ها و مجموعه‌های modifier محصول را تنظیم کنید."
+      },
+      "combos": {
+        "title": "کمبوها",
+        "description": "وعده‌های ترکیبی و پیشنهادهای بسته‌ای بسازید."
+      }
+    },
+    "inventory": {
+      "items": {
+        "title": "فهرست اقلام",
+        "description": "مواد اولیه، کالاهای نهایی و اقلام موجودی را رهگیری کنید."
+      },
+      "warehouses": {
+        "title": "فهرست انبارها",
+        "description": "مکان‌های نگهداری و نواحی موجودی شعب را مدیریت کنید."
+      },
+      "suppliers": {
+        "title": "فهرست تامین‌کنندگان",
+        "description": "سوابق تامین‌کننده و روابط خرید را مدیریت کنید."
+      },
+      "stockReceipts": {
+        "title": "رسیدهای انبار",
+        "description": "ورود موجودی به انبار را ثبت کنید."
+      },
+      "stockAdjustments": {
+        "title": "اصلاحات موجودی",
+        "description": "موجودی را با تایید و قابلیت audit اصلاح کنید."
+      }
+    }
+  }
+}

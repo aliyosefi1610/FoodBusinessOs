@@ -1,0 +1,56 @@
+:root {
+  --p-primary-color: var(--fb-primary);
+  --p-primary-contrast-color: var(--fb-primary-contrast);
+  --p-surface-0: var(--fb-surface);
+  --p-surface-50: var(--fb-surface-2);
+  --p-content-background: var(--fb-surface);
+  --p-content-color: var(--fb-text);
+  --p-text-color: var(--fb-text);
+  --p-text-muted-color: var(--fb-text-muted);
+  --p-content-border-color: var(--fb-border);
+  --p-border-color: var(--fb-border);
+  --p-green-500: var(--fb-success);
+  --p-yellow-500: var(--fb-warning);
+  --p-red-500: var(--fb-danger);
+}
+
+.p-select-overlay,
+.p-multiselect-overlay,
+.p-autocomplete-overlay,
+.p-datepicker-panel,
+.p-popover,
+.p-menu,
+.p-overlaypanel,
+.p-dialog,
+.p-drawer {
+  background: var(--fb-surface);
+  color: var(--fb-text);
+  border: 1px solid var(--fb-border);
+  box-shadow: 0 18px 45px color-mix(in srgb, var(--fb-text) 14%, transparent);
+}
+
+.p-select-list,
+.p-multiselect-list,
+.p-autocomplete-list,
+.p-menu-list {
+  background: var(--fb-surface);
+  color: var(--fb-text);
+}
+
+.p-select-option,
+.p-multiselect-option,
+.p-autocomplete-option,
+.p-menu-item-content {
+  color: var(--fb-text);
+}
+
+.p-select-option:hover,
+.p-select-option.p-focus,
+.p-multiselect-option:hover,
+.p-multiselect-option.p-focus,
+.p-autocomplete-option:hover,
+.p-autocomplete-option.p-focus,
+.p-menu-item-content:hover {
+  background: var(--fb-surface-2);
+  color: var(--fb-primary);
+}

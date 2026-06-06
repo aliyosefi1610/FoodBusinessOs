@@ -1,0 +1,38 @@
+@use '../../../libs/core/theme/src/lib/styles/index.scss';
+@use '../../../libs/core/i18n/src/lib/styles/direction.scss';
+@use './styles/app-tokens';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  min-height: 100%;
+  margin: 0;
+  overflow: hidden;
+  font-family:
+    Inter,
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    sans-serif;
+}
+
+body {
+  background: var(--fb-background);
+  color: var(--fb-text);
+}
+
+fb-root {
+  display: block;
+  height: 100%;
+  overflow: hidden;
+}

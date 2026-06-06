@@ -1,0 +1,13 @@
+.shell-footer {
+  min-height: var(--fb-app-footer-height);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--fb-app-shell-gap);
+  padding: 0.75rem var(--fb-app-shell-padding);
+  border-block-start: 1px solid var(--fb-border);
+  color: var(--fb-text-muted);
+  background: var(--fb-surface);
+  font-size: 0.8125rem;
+}
+

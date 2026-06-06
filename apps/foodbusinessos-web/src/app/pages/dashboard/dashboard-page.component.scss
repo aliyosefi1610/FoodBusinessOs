@@ -1,0 +1,6 @@
+@use '../../../styles/app-mixins' as mixins;
+
+.dashboard-grid {
+  @include mixins.responsive-grid(1, 2, 4);
+}
+

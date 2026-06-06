@@ -1,0 +1,49 @@
+@use '../../../../styles/app-mixins' as mixins;
+
+.main-layout {
+  @include mixins.viewport-shell;
+
+  display: grid;
+  grid-template-rows: var(--fb-app-header-height) minmax(0, 1fr) var(--fb-app-footer-height);
+  background: var(--fb-background);
+  color: var(--fb-text);
+}
+
+.main-layout__body {
+  min-height: 0;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  overflow: hidden;
+}
+
+.main-layout__sidebar {
+  min-height: 0;
+  overflow: hidden;
+  background: var(--fb-surface);
+}
+
+.main-layout__content {
+  @include mixins.scroll-area;
+
+  min-width: 0;
+  padding: var(--fb-app-shell-padding);
+}
+
+.main-layout__mobile-drawer {
+  display: none;
+}
+
+@media (max-width: 720px) {
+  .main-layout__body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .main-layout__sidebar {
+    display: none;
+  }
+
+  .main-layout__mobile-drawer {
+    display: block;
+  }
+}
+

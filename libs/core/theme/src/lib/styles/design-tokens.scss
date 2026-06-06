@@ -1,0 +1,35 @@
+:root,
+:root[data-fb-theme='light'] {
+  --fb-primary: #2563eb;
+  --fb-primary-contrast: #ffffff;
+  --fb-surface: #ffffff;
+  --fb-surface-2: #f8fafc;
+  --fb-background: #f1f5f9;
+  --fb-text: #0f172a;
+  --fb-text-muted: #64748b;
+  --fb-border: #e2e8f0;
+  --fb-success: #16a34a;
+  --fb-warning: #d97706;
+  --fb-danger: #dc2626;
+}
+
+:root[data-fb-theme='dark'] {
+  --fb-primary: #60a5fa;
+  --fb-primary-contrast: #020617;
+  --fb-surface: #0f172a;
+  --fb-surface-2: #1e293b;
+  --fb-background: #020617;
+  --fb-text: #f8fafc;
+  --fb-text-muted: #94a3b8;
+  --fb-border: #334155;
+  --fb-success: #22c55e;
+  --fb-warning: #f59e0b;
+  --fb-danger: #f87171;
+}
+
+html,
+body {
+  background: var(--fb-background);
+  color: var(--fb-text);
+}
+

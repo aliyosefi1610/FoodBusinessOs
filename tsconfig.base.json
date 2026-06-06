@@ -1,0 +1,39 @@
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "baseUrl": ".",
+    "outDir": "./dist/out-tsc",
+    "strict": true,
+    "noImplicitOverride": true,
+    "noPropertyAccessFromIndexSignature": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "sourceMap": true,
+    "declaration": false,
+    "experimentalDecorators": true,
+    "moduleResolution": "bundler",
+    "importHelpers": true,
+    "target": "ES2022",
+    "module": "ES2022",
+    "lib": ["ES2022", "dom"],
+    "paths": {
+      "@foodbusinessos/core/i18n": ["libs/core/i18n/src/index.ts"],
+      "@foodbusinessos/core/branch-context": ["libs/core/branch-context/src/index.ts"],
+      "@foodbusinessos/core/current-user": ["libs/core/current-user/src/index.ts"],
+      "@foodbusinessos/core/feature-flags": ["libs/core/feature-flags/src/index.ts"],
+      "@foodbusinessos/core/settings": ["libs/core/settings/src/index.ts"],
+      "@foodbusinessos/core/tenant-context": ["libs/core/tenant-context/src/index.ts"],
+      "@foodbusinessos/core/theme": ["libs/core/theme/src/index.ts"],
+      "@foodbusinessos/shared/permissions": ["libs/shared/permissions/src/index.ts"],
+      "@foodbusinessos/shared/ui": ["libs/shared/ui/src/index.ts"]
+    }
+  },
+  "angularCompilerOptions": {
+    "enableI18nLegacyMessageIdFormat": false,
+    "strictInjectionParameters": true,
+    "strictInputAccessModifiers": true,
+    "strictTemplates": true
+  }
+}

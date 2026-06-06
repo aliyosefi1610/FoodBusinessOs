@@ -1,0 +1,48 @@
+@mixin viewport-shell {
+  height: 100dvh;
+  min-height: 100dvh;
+  overflow: hidden;
+}
+
+@mixin scroll-area {
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+}
+
+@mixin shell-surface {
+  background: var(--fb-surface);
+  color: var(--fb-text);
+}
+
+@mixin interactive-row {
+  min-height: var(--fb-app-control-height);
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  border-radius: var(--fb-app-control-radius);
+  padding: 0.625rem 0.75rem;
+  color: var(--fb-text);
+  text-decoration: none;
+}
+
+@mixin active-row {
+  background: var(--fb-surface-2);
+  color: var(--fb-primary);
+}
+
+@mixin responsive-grid($mobile: 1, $tablet: 2, $desktop: 4) {
+  display: grid;
+  grid-template-columns: repeat($mobile, minmax(0, 1fr));
+  gap: var(--fb-app-shell-gap);
+
+  @media (min-width: 768px) {
+    grid-template-columns: repeat($tablet, minmax(0, 1fr));
+  }
+
+  @media (min-width: 1200px) {
+    grid-template-columns: repeat($desktop, minmax(0, 1fr));
+  }
+}
+

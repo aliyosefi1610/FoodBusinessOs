@@ -1,0 +1,194 @@
+{
+  "core": {
+    "appName": "FoodBusinessOS"
+  },
+  "common": {
+    "actions": {
+      "create": "Create",
+      "filter": "Filter",
+      "save": "Save"
+    },
+    "fields": {
+      "name": "Name",
+      "status": "Status",
+      "updatedAt": "Updated"
+    },
+    "status": {
+      "active": "Active",
+      "draft": "Draft"
+    },
+    "sample": {
+      "primaryRecord": "Primary record",
+      "secondaryRecord": "Secondary record"
+    }
+  },
+  "sharedUi": {
+    "actions": {
+      "cancel": "Cancel",
+      "confirm": "Confirm",
+      "clearSearch": "Clear search"
+    },
+    "confirmDialog": {
+      "title": "Confirm"
+    },
+    "states": {
+      "loading": "Loading",
+      "errorTitle": "Something went wrong",
+      "emptyTitle": "No data yet",
+      "noRecords": "No records found"
+    },
+    "search": {
+      "placeholder": "Search"
+    },
+    "columnSelector": {
+      "placeholder": "Columns"
+    },
+    "language": {
+      "english": "English",
+      "persian": "Persian"
+    },
+    "theme": {
+      "light": "Light",
+      "dark": "Dark",
+      "system": "System"
+    }
+  },
+  "shell": {
+    "header": {
+      "toggleSidebar": "Toggle sidebar",
+      "notifications": "Notifications"
+    },
+    "footer": {
+      "secureWorkspace": "Secure ERP workspace"
+    },
+    "badges": {
+      "beta": "Beta"
+    },
+    "menu": {
+      "dashboard": "Dashboard",
+      "operations": "Operations",
+      "menuEngine": "Menu Engine",
+      "inventory": "Inventory",
+      "recipeCosting": "Recipe Costing",
+      "sales": "Sales",
+      "kitchen": "Kitchen",
+      "customers": "Customers",
+      "crm": "CRM",
+      "loyalty": "Loyalty",
+      "marketing": "Marketing",
+      "finance": "Finance",
+      "accounting": "Accounting",
+      "cashFlow": "Cash Flow",
+      "organization": "Organization",
+      "branches": "Branches",
+      "franchise": "Franchise",
+      "analytics": "Analytics",
+      "bi": "BI",
+      "forecasting": "Forecasting",
+      "ai": "AI",
+      "settings": "Settings",
+      "users": "Users",
+      "roles": "Roles",
+      "permissions": "Permissions",
+      "subscription": "Subscription"
+    }
+  },
+  "dashboard": {
+    "title": "Executive Dashboard",
+    "description": "A live operating view across sales, customers, inventory, and cost performance.",
+    "kpis": {
+      "salesToday": "Sales Today",
+      "revenueToday": "Revenue Today",
+      "ordersToday": "Orders Today",
+      "inventoryAlerts": "Inventory Alerts",
+      "foodCost": "Food Cost",
+      "activeCustomers": "Active Customers"
+    },
+    "trends": {
+      "up": "Trending up",
+      "down": "Improving",
+      "stable": "Stable",
+      "review": "Needs review"
+    }
+  },
+  "templates": {
+    "details": {
+      "title": "Details",
+      "description": "Review the selected record.",
+      "cardTitle": "Record overview"
+    },
+    "form": {
+      "description": "Create or update the selected record.",
+      "cardTitle": "Form"
+    },
+    "wizard": {
+      "title": "Wizard",
+      "description": "Complete the guided workflow.",
+      "steps": {
+        "basics": "Basics",
+        "review": "Review"
+      }
+    },
+    "report": {
+      "title": "Report",
+      "description": "Analyze filtered operational data."
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Sign in"
+    }
+  },
+  "pages": {
+    "menuEngine": {
+      "categories": {
+        "title": "Categories List",
+        "description": "Manage menu categories across active branches."
+      },
+      "products": {
+        "title": "Products List",
+        "description": "Manage sellable products and menu items."
+      },
+      "productCreate": {
+        "title": "Product Create"
+      },
+      "productEdit": {
+        "title": "Product Edit"
+      },
+      "variants": {
+        "title": "Variants",
+        "description": "Control product variant groups and options."
+      },
+      "modifiers": {
+        "title": "Modifiers",
+        "description": "Configure product add-ons and modifier sets."
+      },
+      "combos": {
+        "title": "Combos",
+        "description": "Build combo meals and bundled offers."
+      }
+    },
+    "inventory": {
+      "items": {
+        "title": "Items List",
+        "description": "Track raw materials, finished goods, and stock items."
+      },
+      "warehouses": {
+        "title": "Warehouses List",
+        "description": "Manage storage locations and branch stock areas."
+      },
+      "suppliers": {
+        "title": "Suppliers List",
+        "description": "Manage supplier records and purchasing relationships."
+      },
+      "stockReceipts": {
+        "title": "Stock Receipts",
+        "description": "Record inbound stock movements."
+      },
+      "stockAdjustments": {
+        "title": "Stock Adjustments",
+        "description": "Adjust stock with approval and audit visibility."
+      }
+    }
+  }
+}

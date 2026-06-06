@@ -1,0 +1,63 @@
+@use '../../../styles/app-mixins' as mixins;
+
+:host {
+  @include mixins.shell-surface;
+
+  display: block;
+  height: 100%;
+  overflow: hidden;
+}
+
+.shell-sidebar {
+  width: var(--fb-app-sidebar-width);
+  height: 100%;
+  border-inline-end: 1px solid var(--fb-border);
+  transition: width var(--fb-app-transition-fast);
+  overflow: hidden;
+}
+
+.shell-sidebar--collapsed {
+  width: var(--fb-app-sidebar-collapsed-width);
+}
+
+.shell-sidebar__scroll {
+  @include mixins.scroll-area;
+
+  height: 100%;
+  padding: 0.75rem;
+}
+
+.shell-sidebar__group {
+  margin-block-end: 0.5rem;
+}
+
+.shell-sidebar__group-header,
+.shell-sidebar__link {
+  @include mixins.interactive-row;
+}
+
+.shell-sidebar__group-header {
+  font-weight: 700;
+}
+
+.shell-sidebar__children {
+  display: grid;
+  gap: 0.25rem;
+  padding-inline-start: 0.75rem;
+}
+
+.shell-sidebar__link {
+  color: var(--fb-text-muted);
+}
+
+.shell-sidebar__link:hover,
+.shell-sidebar__link--active {
+  @include mixins.active-row;
+}
+
+.shell-sidebar__link i,
+.shell-sidebar__group-header i {
+  width: 1.125rem;
+  text-align: center;
+}
+

@@ -1,0 +1,38 @@
+html[dir='rtl'],
+body[dir='rtl'] {
+  direction: rtl;
+}
+
+html[dir='ltr'],
+body[dir='ltr'] {
+  direction: ltr;
+}
+
+[data-fb-sidebar],
+[data-fb-form],
+[data-fb-table],
+[data-fb-menu],
+.p-drawer,
+.p-dialog,
+.p-menu,
+.p-menubar,
+.p-breadcrumb,
+.p-datatable,
+.p-table,
+.p-inputtext,
+.p-select,
+.p-multiselect,
+.p-autocomplete,
+.p-datepicker {
+  direction: inherit;
+}
+
+[data-fb-dir='rtl'],
+[dir='rtl'] .p-datatable,
+[dir='rtl'] .p-table,
+[dir='rtl'] .p-menu,
+[dir='rtl'] .p-menubar,
+[dir='rtl'] .p-dialog,
+[dir='rtl'] .p-drawer {
+  text-align: start;
+}
