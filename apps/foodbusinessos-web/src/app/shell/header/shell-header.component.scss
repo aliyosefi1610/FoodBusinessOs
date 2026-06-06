@@ -10,10 +10,10 @@
 .shell-header {
   min-height: var(--fb-app-header-height);
   display: grid;
-  grid-template-columns: auto minmax(12rem, 1fr) auto auto;
+  grid-template-columns: minmax(16rem, auto) minmax(12rem, 1fr) minmax(18rem, auto) auto;
   align-items: center;
-  gap: var(--fb-app-shell-gap);
-  padding: 0.75rem var(--fb-app-shell-padding);
+  gap: var(--figma-spacing-lg);
+  padding: var(--figma-spacing-lg) var(--fb-app-shell-padding);
 }
 
 .shell-header__brand,
@@ -23,6 +23,20 @@
   display: flex;
   align-items: center;
   gap: 0.75rem;
+}
+
+.shell-header__brand,
+.shell-header__search,
+.shell-header__context {
+  min-width: 0;
+}
+
+.shell-header__search {
+  max-width: 34rem;
+}
+
+.shell-header__context {
+  justify-content: flex-end;
 }
 
 .shell-header__logo {
@@ -39,6 +53,14 @@
 .shell-header__title {
   display: grid;
   gap: 0.125rem;
+  min-width: 0;
+}
+
+.shell-header__title strong,
+.shell-header__title span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .shell-header__title span,
@@ -49,15 +71,52 @@
 
 .shell-header__tools {
   justify-content: flex-end;
-  gap: 0.5rem;
+  gap: var(--figma-spacing-xs);
+  white-space: nowrap;
 }
 
-@media (max-width: 1024px) {
+.shell-header__notification {
+  position: relative;
+}
+
+.shell-header__notification::after {
+  content: '';
+  position: absolute;
+  inset-block-start: 0.5rem;
+  inset-inline-end: 0.5rem;
+  width: 0.5rem;
+  height: 0.5rem;
+  border: 2px solid var(--fb-surface);
+  border-radius: var(--fb-radius-full);
+  background: var(--fb-danger);
+  pointer-events: none;
+}
+
+:host ::ng-deep .shell-header__tool-button {
+  color: var(--fb-text-muted);
+}
+
+:host ::ng-deep .shell-header__tool-button:hover {
+  color: var(--fb-primary);
+  background: var(--figma-color-background-bg-brand-primary);
+}
+
+@media (max-width: 1280px) {
   .shell-header {
     grid-template-columns: auto 1fr auto;
   }
 
   .shell-header__context {
+    display: none;
+  }
+}
+
+@media (max-width: 960px) {
+  .shell-header {
+    grid-template-columns: 1fr auto;
+  }
+
+  .shell-header__search {
     display: none;
   }
 }
@@ -71,5 +130,9 @@
   .shell-header__title,
   .shell-header__user span {
     display: none;
+  }
+
+  .shell-header__brand {
+    gap: var(--figma-spacing-sm);
   }
 }

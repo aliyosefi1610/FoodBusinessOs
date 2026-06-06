@@ -23,6 +23,11 @@
                 "glob": "**/*",
                 "input": "libs/core/i18n/src/assets",
                 "output": "assets"
+              },
+              {
+                "glob": "**/*",
+                "input": "libs/core/theme/src/lib/fonts",
+                "output": "assets/fonts"
               }
             ],
             "styles": [
@@ -66,4 +71,3 @@
     }
   }
 }
-

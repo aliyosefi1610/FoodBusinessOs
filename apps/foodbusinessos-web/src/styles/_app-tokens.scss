@@ -3,10 +3,9 @@
   --fb-app-footer-height: 2.75rem;
   --fb-app-sidebar-width: 17rem;
   --fb-app-sidebar-collapsed-width: 4.75rem;
-  --fb-app-shell-gap: 1rem;
-  --fb-app-shell-padding: 1rem;
-  --fb-app-control-radius: 8px;
+  --fb-app-shell-gap: var(--figma-spacing-xl);
+  --fb-app-shell-padding: var(--figma-spacing-xl);
+  --fb-app-control-radius: var(--figma-radius-md);
   --fb-app-control-height: 2.75rem;
   --fb-app-transition-fast: 160ms ease;
 }
-

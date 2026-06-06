@@ -15,6 +15,7 @@ import { FbTableColumn } from '../../primitives';
       [loading]="loading()"
       [dataKey]="dataKey()"
       [rowHover]="true"
+      [styleClass]="'fb-table-shell'"
       [tableStyleClass]="'fb-table'"
       (onRowSelect)="onRowSelect($event.data)"
     >
@@ -44,9 +45,7 @@ import { FbTableColumn } from '../../primitives';
       </ng-template>
     </p-table>
   `,
-  styles: [
-    ':host{display:block}.fb-table__cell--center{text-align:center}.fb-table__cell--end{text-align:end}.fb-table__cell--start{text-align:start}',
-  ],
+  styles: [':host{display:block}.fb-table__cell--center{text-align:center}.fb-table__cell--end{text-align:end}.fb-table__cell--start{text-align:start}'],
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class FbTableComponent<TRow extends Record<string, unknown> = Record<string, unknown>> {

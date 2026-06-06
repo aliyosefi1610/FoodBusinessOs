@@ -1,0 +1,145 @@
+.fb-table-shell {
+  border: 1px solid var(--fb-border);
+  border-radius: var(--fb-radius-lg);
+  background: var(--fb-surface);
+  color: var(--fb-text);
+  overflow: hidden;
+  box-shadow: 0 1px 2px var(--figma-color-effects-shadows-shadow-sm-01);
+}
+
+.fb-table-shell .p-datatable-table-container {
+  background: var(--fb-surface);
+}
+
+.fb-table,
+.fb-data-grid {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: var(--figma-font-size-text-sm);
+  line-height: var(--figma-line-height-text-sm);
+}
+
+.fb-table .p-datatable-thead > tr > th,
+.fb-data-grid .p-datatable-thead > tr > th {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 1;
+  padding: var(--figma-spacing-lg) var(--figma-spacing-xl);
+  border: 0;
+  border-block-end: 1px solid var(--fb-border);
+  background: var(--fb-surface-2);
+  color: var(--fb-text-muted);
+  font-family: var(--fb-font-family);
+  font-size: var(--figma-font-size-text-xs);
+  font-weight: var(--fb-font-weight-semibold);
+  line-height: var(--figma-line-height-text-xs);
+  text-align: start;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.fb-table .p-datatable-tbody > tr,
+.fb-data-grid .p-datatable-tbody > tr {
+  background: var(--fb-surface);
+  color: var(--fb-text);
+  transition:
+    background var(--fb-app-transition-fast, 160ms ease),
+    color var(--fb-app-transition-fast, 160ms ease);
+}
+
+.fb-table .p-datatable-tbody > tr:nth-child(even),
+.fb-data-grid .p-datatable-tbody > tr:nth-child(even) {
+  background: color-mix(in srgb, var(--fb-surface-2) 48%, var(--fb-surface));
+}
+
+.fb-table-shell.p-datatable-hoverable .p-datatable-tbody > tr:not(.p-datatable-row-selected):hover,
+.fb-table-shell.p-datatable-hoverable .p-datatable-tbody > tr:not(.p-datatable-row-selected):focus-within {
+  background: var(--figma-color-background-bg-brand-primary);
+  color: var(--fb-text);
+}
+
+.fb-table .p-datatable-tbody > tr > td,
+.fb-data-grid .p-datatable-tbody > tr > td {
+  padding: var(--figma-spacing-lg) var(--figma-spacing-xl);
+  border: 0;
+  border-block-end: 1px solid var(--fb-border-subtle);
+  color: inherit;
+  vertical-align: middle;
+}
+
+.fb-table .p-datatable-tbody > tr:last-child > td,
+.fb-data-grid .p-datatable-tbody > tr:last-child > td {
+  border-block-end: 0;
+}
+
+.fb-table .p-datatable-thead > tr > th:first-child,
+.fb-data-grid .p-datatable-thead > tr > th:first-child,
+.fb-table .p-datatable-tbody > tr > td:first-child,
+.fb-data-grid .p-datatable-tbody > tr > td:first-child {
+  padding-inline-start: var(--figma-spacing-2xl);
+}
+
+.fb-table .p-datatable-thead > tr > th:last-child,
+.fb-data-grid .p-datatable-thead > tr > th:last-child,
+.fb-table .p-datatable-tbody > tr > td:last-child,
+.fb-data-grid .p-datatable-tbody > tr > td:last-child {
+  padding-inline-end: var(--figma-spacing-2xl);
+}
+
+.fb-table .p-sortable-column,
+.fb-data-grid .p-sortable-column {
+  cursor: pointer;
+  outline: 0;
+}
+
+.fb-table .p-sortable-column:focus-visible,
+.fb-data-grid .p-sortable-column:focus-visible {
+  box-shadow: inset 0 0 0 2px var(--fb-focus-ring);
+}
+
+.fb-table .p-sortable-column-icon,
+.fb-data-grid .p-sortable-column-icon,
+.fb-table .p-datatable-sort-icon,
+.fb-data-grid .p-datatable-sort-icon {
+  color: var(--fb-text-subtle);
+}
+
+.fb-table .p-datatable-emptymessage > td,
+.fb-data-grid .p-datatable-emptymessage > td {
+  padding: var(--figma-spacing-6xl) var(--figma-spacing-xl);
+  color: var(--fb-text-muted);
+  text-align: center;
+}
+
+.fb-table-shell .p-paginator {
+  display: flex;
+  gap: var(--figma-spacing-xs);
+  justify-content: flex-end;
+  padding: var(--figma-spacing-lg) var(--figma-spacing-xl);
+  border-block-start: 1px solid var(--fb-border);
+  background: var(--fb-surface);
+  color: var(--fb-text-muted);
+}
+
+.fb-table-shell .p-paginator .p-paginator-page,
+.fb-table-shell .p-paginator .p-paginator-first,
+.fb-table-shell .p-paginator .p-paginator-prev,
+.fb-table-shell .p-paginator .p-paginator-next,
+.fb-table-shell .p-paginator .p-paginator-last {
+  min-width: 2rem;
+  height: 2rem;
+  border-radius: var(--fb-radius-md);
+  color: var(--fb-text-muted);
+}
+
+.fb-table-shell .p-paginator .p-paginator-page.p-highlight,
+.fb-table-shell .p-paginator .p-paginator-page.p-paginator-page-selected {
+  background: var(--fb-primary);
+  color: var(--fb-primary-contrast);
+}
+
+.fb-table-shell .p-paginator .p-disabled {
+  color: var(--figma-color-text-text-disabled);
+  opacity: 1;
+}

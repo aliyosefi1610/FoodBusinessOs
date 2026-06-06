@@ -27,6 +27,7 @@ export interface FbDataGridLazyLoadEvent {
       [dataKey]="dataKey()"
       [scrollable]="scrollable()"
       [rowHover]="true"
+      [styleClass]="'fb-table-shell'"
       [tableStyleClass]="'fb-data-grid'"
       (onLazyLoad)="lazyLoad.emit($event)"
       (onRowSelect)="onRowSelect($event.data)"

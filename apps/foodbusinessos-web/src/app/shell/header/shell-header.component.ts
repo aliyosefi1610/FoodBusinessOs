@@ -4,15 +4,13 @@ import { BranchContextStore } from '@foodbusinessos/core/branch-context';
 import { CurrentUserStore } from '@foodbusinessos/core/current-user';
 import { I18nService } from '@foodbusinessos/core/i18n';
 import { TenantContextStore } from '@foodbusinessos/core/tenant-context';
-import { ThemeService } from '@foodbusinessos/core/theme';
+import { ThemeService, ThemeStore } from '@foodbusinessos/core/theme';
 import {
   FbAvatarComponent,
-  FbBadgeComponent,
   FbIconButtonComponent,
   FbLanguageSwitcherComponent,
   FbSearchBoxComponent,
   FbSelectComponent,
-  FbThemeSwitcherComponent,
 } from '@foodbusinessos/shared/ui';
 import { TranslocoPipe } from '@jsverse/transloco';
 
@@ -23,12 +21,10 @@ import { TranslocoPipe } from '@jsverse/transloco';
     CommonModule,
     TranslocoPipe,
     FbAvatarComponent,
-    FbBadgeComponent,
     FbIconButtonComponent,
     FbLanguageSwitcherComponent,
     FbSearchBoxComponent,
     FbSelectComponent,
-    FbThemeSwitcherComponent,
   ],
   template: `
     <header class="shell-header">
@@ -59,9 +55,19 @@ import { TranslocoPipe } from '@jsverse/transloco';
       </div>
 
       <div class="shell-header__tools">
-        <fb-icon-button icon="pi pi-bell" [ariaLabel]="'shell.header.notifications' | transloco" />
-        <fb-badge value="3" severity="danger" />
-        <fb-theme-switcher (themeChanged)="theme.setTheme($event)" />
+        <div class="shell-header__notification">
+          <fb-icon-button
+            icon="pi pi-bell"
+            styleClass="shell-header__tool-button"
+            [ariaLabel]="'shell.header.notifications' | transloco"
+          />
+        </div>
+        <fb-icon-button
+          [icon]="themeIcon()"
+          styleClass="shell-header__tool-button"
+          [ariaLabel]="themeLabelKey() | transloco"
+          (pressed)="theme.toggleTheme()"
+        />
         <fb-language-switcher (languageChanged)="i18n.setLanguage($event === 'fa' ? 'fa' : 'en')" />
         <div class="shell-header__user">
           <fb-avatar [label]="currentUser.user().initials" />
@@ -82,7 +88,10 @@ export class ShellHeaderComponent {
   readonly tenant = inject(TenantContextStore);
   readonly branch = inject(BranchContextStore);
   readonly currentUser = inject(CurrentUserStore);
+  private readonly themeStore = inject(ThemeStore);
 
   readonly tenantOptions = computed(() => [{ label: this.tenant.tenant().name, value: this.tenant.tenant().id }]);
   readonly branchOptions = computed(() => this.branch.branches().map((branch) => ({ label: branch.name, value: branch.id })));
+  readonly themeIcon = computed(() => (this.themeStore.resolvedTheme() === 'dark' ? 'pi pi-sun' : 'pi pi-moon'));
+  readonly themeLabelKey = computed(() => (this.themeStore.resolvedTheme() === 'dark' ? 'sharedUi.theme.light' : 'sharedUi.theme.dark'));
 }
