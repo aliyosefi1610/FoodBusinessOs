@@ -1,0 +1,31 @@
+{
+  "api": {
+    "baseUrl": "http://localhost:5089",
+    "prefix": "/api/v1",
+    "scalarUrl": "http://localhost:5089/scalar",
+    "endpoints": {
+      "auth": {
+        "login": "/auth/login",
+        "refresh": "/auth/refresh",
+        "logout": "/auth/logout"
+      },
+      "context": "/context",
+      "identity": {
+        "permissions": "/identity/me/permissions",
+        "users": "/identity/users"
+      },
+      "modules": {
+        "catalog": "/modules",
+        "byCode": "/modules/{code}"
+      },
+      "subscriptions": {
+        "plans": "/plans",
+        "current": "/subscriptions/current",
+        "create": "/subscriptions"
+      }
+    }
+  },
+  "auth": {
+    "defaultDeviceName": "Back Office"
+  }
+}

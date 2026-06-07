@@ -1,35 +1,45 @@
 import { ChangeDetectionStrategy, Component, computed, input, model } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { SelectModule } from 'primeng/select';
-import { FbSelectOption } from '../../primitives';
+import { FbFormControlBaseComponent, FbSelectOption } from '../../primitives';
 
 @Component({
   selector: 'fb-select',
   standalone: true,
   imports: [FormsModule, SelectModule],
   template: `
-    <p-select
-      [ngModel]="value()"
-      (ngModelChange)="value.set($event)"
-      [options]="primeOptions()"
-      optionLabel="label"
-      optionValue="value"
-      optionDisabled="disabled"
-      [placeholder]="placeholder()"
-      [disabled]="disabled()"
-      [filter]="filter()"
-      [showClear]="showClear()"
-      [styleClass]="'fb-select'"
-    />
+    <label class="fb-field">
+      @if (label()) {
+        <span class="fb-field__label">{{ label() }}</span>
+      }
+      <p-select
+        [ngModel]="controlValue()"
+        (ngModelChange)="setControlValue($event)"
+        (onBlur)="markControlTouched()"
+        [options]="primeOptions()"
+        optionLabel="label"
+        optionValue="value"
+        optionDisabled="disabled"
+        [placeholder]="placeholder()"
+        [disabled]="controlDisabled()"
+        [filter]="filter()"
+        [showClear]="showClear()"
+        [styleClass]="'fb-select'"
+        [class.p-invalid]="controlInvalid()"
+      />
+      @if (controlInvalid() && controlError()) {
+        <small class="fb-field__error">{{ controlError() }}</small>
+      }
+    </label>
   `,
-  styles: [':host{display:block}:host ::ng-deep .fb-select{width:100%}'],
+  styles: [
+    ':host{display:block}.fb-field{display:grid;gap:.45rem}.fb-field__label{color:var(--fb-text);font-size:.9rem;font-weight:700;line-height:1.6}.fb-field__error{color:var(--fb-danger);font-size:.8rem;line-height:1.6}:host ::ng-deep .fb-select{width:100%}',
+  ],
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
-export class FbSelectComponent<TValue = unknown> {
+export class FbSelectComponent<TValue = unknown> extends FbFormControlBaseComponent<TValue | null> {
   readonly value = model<TValue | null>(null);
   readonly options = input<readonly FbSelectOption<TValue>[]>([]);
-  readonly placeholder = input('');
-  readonly disabled = input(false);
   readonly filter = input(false);
   readonly showClear = input(true);
   protected readonly primeOptions = computed(() => [...this.options()]);

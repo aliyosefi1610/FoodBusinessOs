@@ -22,9 +22,9 @@ export class I18nStore {
   }
 
   restore(): FbLanguageCode {
-    const language = this.readStoredLanguage();
-    this.languageSignal.set(language);
-    return language;
+    this.languageSignal.set(this.defaultLanguage);
+    this.persist(this.defaultLanguage);
+    return this.defaultLanguage;
   }
 
   private resolveDirection(language: FbLanguageCode): FbDirection {
@@ -50,4 +50,3 @@ export class I18nStore {
     return typeof localStorage !== 'undefined';
   }
 }
-

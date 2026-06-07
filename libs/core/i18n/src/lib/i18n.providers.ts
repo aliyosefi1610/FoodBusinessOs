@@ -12,8 +12,8 @@ export function provideFbI18n(): EnvironmentProviders {
     provideTransloco({
       config: {
         availableLangs: ['en', 'fa'],
-        defaultLang: 'en',
-        fallbackLang: 'en',
+        defaultLang: 'fa',
+        fallbackLang: 'fa',
         reRenderOnLangChange: true,
         prodMode: false,
         missingHandler: {
@@ -30,4 +30,3 @@ export function provideFbI18n(): EnvironmentProviders {
     },
   ]);
 }
-

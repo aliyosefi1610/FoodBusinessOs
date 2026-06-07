@@ -19,6 +19,8 @@
     "module": "ES2022",
     "lib": ["ES2022", "dom"],
     "paths": {
+      "@foodbusinessos/core/api": ["libs/core/api/src/index.ts"],
+      "@foodbusinessos/core/auth": ["libs/core/auth/src/index.ts"],
       "@foodbusinessos/core/i18n": ["libs/core/i18n/src/index.ts"],
       "@foodbusinessos/core/branch-context": ["libs/core/branch-context/src/index.ts"],
       "@foodbusinessos/core/current-user": ["libs/core/current-user/src/index.ts"],

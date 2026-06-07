@@ -1,0 +1,306 @@
+:root {
+  --fb-control-background: var(--fb-surface);
+  --fb-control-background-hover: color-mix(in srgb, var(--fb-surface-2) 72%, var(--fb-surface));
+  --fb-control-background-disabled: color-mix(in srgb, var(--fb-surface-2) 82%, var(--fb-surface));
+  --fb-control-border: color-mix(in srgb, var(--fb-border) 92%, var(--fb-text) 8%);
+  --fb-control-border-hover: color-mix(in srgb, var(--fb-primary) 46%, var(--fb-border));
+  --fb-control-text: var(--fb-text);
+  --fb-control-placeholder: var(--fb-text-subtle);
+  --fb-control-shadow-focus: 0 0 0 0.2rem color-mix(in srgb, var(--fb-primary) 16%, transparent);
+  --fb-control-height: var(--fb-app-control-height, 2.75rem);
+  --fb-control-radius: var(--fb-app-control-radius, var(--fb-radius-md));
+  --fb-control-padding-x: 0.875rem;
+  --fb-control-padding-y: 0.625rem;
+}
+
+.p-inputtext,
+.p-textarea,
+.p-select,
+.p-multiselect,
+.p-autocomplete,
+.p-inputnumber,
+.p-datepicker,
+.p-password {
+  color: var(--fb-control-text);
+  font-family: var(--fb-font-family);
+  font-size: 0.95rem;
+}
+
+.p-inputtext,
+.p-textarea,
+.p-select,
+.p-multiselect {
+  width: 100%;
+  min-height: var(--fb-control-height);
+  border: 1px solid var(--fb-control-border);
+  border-radius: var(--fb-control-radius);
+  background: var(--fb-control-background);
+  color: var(--fb-control-text);
+  box-shadow: none;
+  outline: 0;
+  transition:
+    border-color var(--fb-app-transition-fast, 160ms ease),
+    box-shadow var(--fb-app-transition-fast, 160ms ease),
+    background-color var(--fb-app-transition-fast, 160ms ease);
+}
+
+.p-inputtext,
+.p-textarea {
+  padding: var(--fb-control-padding-y) var(--fb-control-padding-x);
+}
+
+.p-textarea {
+  line-height: 1.8;
+}
+
+.p-inputtext::placeholder,
+.p-textarea::placeholder,
+.p-select-label.p-placeholder,
+.p-multiselect-label.p-placeholder,
+.p-autocomplete-input::placeholder {
+  color: var(--fb-control-placeholder);
+  opacity: 1;
+}
+
+.p-inputtext:hover:not(:disabled):not([readonly]),
+.p-textarea:hover:not(:disabled):not([readonly]),
+.p-select:not(.p-disabled):hover,
+.p-multiselect:not(.p-disabled):hover {
+  border-color: var(--fb-control-border-hover);
+  background: var(--fb-control-background-hover);
+}
+
+.p-inputtext:enabled:focus,
+.p-textarea:enabled:focus,
+.p-select:not(.p-disabled).p-focus,
+.p-multiselect:not(.p-disabled).p-focus {
+  border-color: var(--fb-primary);
+  box-shadow: var(--fb-control-shadow-focus);
+}
+
+.p-inputtext:disabled,
+.p-textarea:disabled,
+.p-select.p-disabled,
+.p-multiselect.p-disabled {
+  border-color: var(--fb-border-subtle);
+  background: var(--fb-control-background-disabled);
+  color: var(--fb-text-subtle);
+  opacity: 1;
+}
+
+.p-select,
+.p-multiselect {
+  align-items: center;
+}
+
+.p-select-label,
+.p-multiselect-label {
+  padding: var(--fb-control-padding-y) var(--fb-control-padding-x);
+  line-height: 1.5;
+}
+
+.p-select-dropdown,
+.p-multiselect-dropdown,
+.p-datepicker-dropdown,
+.p-autocomplete-dropdown {
+  color: var(--fb-text-muted);
+}
+
+.p-password,
+.p-password-input,
+.p-autocomplete,
+.p-autocomplete-input,
+.p-inputnumber,
+.p-inputnumber-input,
+.p-datepicker,
+.p-datepicker-input {
+  width: 100%;
+}
+
+.p-password,
+.p-autocomplete,
+.p-inputnumber,
+.p-datepicker {
+  display: inline-flex;
+}
+
+.p-password .p-inputtext,
+.p-autocomplete .p-inputtext,
+.p-inputnumber .p-inputtext,
+.p-datepicker .p-inputtext {
+  min-height: var(--fb-control-height);
+}
+
+.p-password .p-inputtext {
+  padding-inline-end: 2.75rem;
+}
+
+.p-password-toggle-mask-icon,
+.p-inputnumber-button,
+.p-datepicker-dropdown,
+.p-autocomplete-dropdown {
+  color: var(--fb-text-muted);
+}
+
+.p-inputnumber-button,
+.p-datepicker-dropdown,
+.p-autocomplete-dropdown {
+  border-color: var(--fb-control-border);
+  background: var(--fb-surface-2);
+}
+
+.p-inputnumber-button:hover,
+.p-datepicker-dropdown:hover,
+.p-autocomplete-dropdown:hover {
+  background: var(--fb-control-background-hover);
+  color: var(--fb-primary);
+}
+
+.p-invalid,
+.ng-invalid.ng-dirty > .p-inputtext,
+.ng-invalid.ng-dirty .p-inputtext,
+.ng-invalid.ng-dirty.p-inputtext {
+  border-color: var(--fb-danger);
+}
+
+.p-invalid:focus,
+.ng-invalid.ng-dirty > .p-inputtext:enabled:focus,
+.ng-invalid.ng-dirty .p-inputtext:enabled:focus,
+.ng-invalid.ng-dirty.p-inputtext:enabled:focus {
+  border-color: var(--fb-danger);
+  box-shadow: 0 0 0 0.2rem color-mix(in srgb, var(--fb-danger) 16%, transparent);
+}
+
+.p-card {
+  border: 1px solid var(--fb-border);
+  border-radius: var(--fb-radius-md);
+  background: var(--fb-surface);
+  color: var(--fb-text);
+  box-shadow: 0 0.5rem 1.5rem color-mix(in srgb, var(--fb-text) 7%, transparent);
+}
+
+.p-card-body {
+  padding: 1.25rem;
+}
+
+.p-card-title {
+  color: var(--fb-text);
+  font-weight: var(--fb-font-weight-semibold);
+}
+
+.p-card-subtitle {
+  color: var(--fb-text-muted);
+}
+
+.p-button {
+  min-height: var(--fb-control-height);
+  border: 1px solid var(--fb-primary);
+  background: var(--fb-primary);
+  color: var(--fb-primary-contrast);
+  border-radius: var(--fb-control-radius);
+  font-family: var(--fb-font-family);
+  font-weight: var(--fb-font-weight-semibold);
+  transition:
+    background-color var(--fb-app-transition-fast, 160ms ease),
+    border-color var(--fb-app-transition-fast, 160ms ease),
+    box-shadow var(--fb-app-transition-fast, 160ms ease);
+}
+
+.p-button:focus-visible {
+  box-shadow: var(--fb-control-shadow-focus);
+}
+
+body .p-inputtext,
+body .p-textarea,
+body .p-select,
+body .p-multiselect {
+  border: 1px solid var(--fb-control-border) !important;
+  border-radius: var(--fb-control-radius) !important;
+  background: var(--fb-control-background) !important;
+  color: var(--fb-control-text) !important;
+  box-shadow: none !important;
+}
+
+body .p-inputtext,
+body .p-textarea {
+  padding: var(--fb-control-padding-y) var(--fb-control-padding-x) !important;
+}
+
+body .p-inputtext:hover:not(:disabled):not([readonly]),
+body .p-textarea:hover:not(:disabled):not([readonly]),
+body .p-select:not(.p-disabled):hover,
+body .p-multiselect:not(.p-disabled):hover {
+  border-color: var(--fb-control-border-hover) !important;
+  background: var(--fb-control-background-hover) !important;
+}
+
+body .p-inputtext:enabled:focus,
+body .p-textarea:enabled:focus,
+body .p-select:not(.p-disabled).p-focus,
+body .p-multiselect:not(.p-disabled).p-focus {
+  border-color: var(--fb-primary) !important;
+  box-shadow: var(--fb-control-shadow-focus) !important;
+}
+
+body .p-inputtext:disabled,
+body .p-textarea:disabled,
+body .p-select.p-disabled,
+body .p-multiselect.p-disabled {
+  border-color: var(--fb-border-subtle) !important;
+  background: var(--fb-control-background-disabled) !important;
+  color: var(--fb-text-subtle) !important;
+  opacity: 1 !important;
+}
+
+body .p-card {
+  border: 1px solid var(--fb-border) !important;
+  border-radius: var(--fb-radius-md) !important;
+  background: var(--fb-surface) !important;
+  color: var(--fb-text) !important;
+}
+
+body .p-button {
+  min-height: var(--fb-control-height) !important;
+  border: 1px solid var(--fb-primary) !important;
+  background: var(--fb-primary) !important;
+  color: var(--fb-primary-contrast) !important;
+  border-radius: var(--fb-control-radius) !important;
+  font-family: var(--fb-font-family) !important;
+  font-weight: var(--fb-font-weight-semibold) !important;
+}
+
+body .p-button:not(:disabled):hover {
+  border-color: var(--fb-primary-hover) !important;
+  background: var(--fb-primary-hover) !important;
+  color: var(--fb-primary-contrast) !important;
+}
+
+body .p-button:disabled {
+  border-color: var(--fb-border-subtle) !important;
+  background: var(--fb-control-background-disabled) !important;
+  color: var(--fb-text-subtle) !important;
+  opacity: 1 !important;
+}
+
+body .p-button.p-button-outlined {
+  border-color: var(--fb-control-border) !important;
+  background: transparent !important;
+  color: var(--fb-primary) !important;
+}
+
+body .p-button.p-button-outlined:not(:disabled):hover {
+  border-color: var(--fb-primary) !important;
+  background: color-mix(in srgb, var(--fb-primary) 10%, transparent) !important;
+  color: var(--fb-primary) !important;
+}
+
+body .p-button.p-button-text {
+  border-color: transparent !important;
+  background: transparent !important;
+  color: var(--fb-primary) !important;
+}
+
+body .p-button.p-button-text:not(:disabled):hover {
+  background: color-mix(in srgb, var(--fb-primary) 10%, transparent) !important;
+  color: var(--fb-primary) !important;
+}

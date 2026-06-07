@@ -12,7 +12,7 @@ export const appRoutes: Routes = [
         children: [
           {
             path: 'login',
-            loadComponent: () => import('./pages/templates/form-page.component').then((module) => module.FormPageComponent),
+            loadComponent: () => import('./pages/auth/login/login-page.component').then((module) => module.LoginPageComponent),
             data: {
               breadcrumbKey: 'auth.login.title',
               titleKey: 'auth.login.title',

@@ -21,6 +21,11 @@
             "assets": [
               {
                 "glob": "**/*",
+                "input": "apps/foodbusinessos-web/src/assets",
+                "output": "assets"
+              },
+              {
+                "glob": "**/*",
                 "input": "libs/core/i18n/src/assets",
                 "output": "assets"
               },

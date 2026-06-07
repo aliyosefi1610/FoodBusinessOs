@@ -1,6 +1,6 @@
 import { ChangeDetectionStrategy, Component, computed, input, output } from '@angular/core';
 import { ButtonModule } from 'primeng/button';
-import { FbButtonVariant, FbSeverity, FbSize } from '../../primitives';
+import { FbButtonVariant, FbSeverity, FbSize, FbUiBaseComponent } from '../../primitives';
 
 @Component({
   selector: 'fb-button',
@@ -23,16 +23,13 @@ import { FbButtonVariant, FbSeverity, FbSize } from '../../primitives';
   `,
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
-export class FbButtonComponent {
+export class FbButtonComponent extends FbUiBaseComponent {
   readonly label = input.required<string>();
   readonly icon = input<string>();
   readonly iconPosition = input<'left' | 'right'>('left');
   readonly severity = input<FbSeverity>('primary');
   readonly size = input<FbSize>('medium');
   readonly variant = input<FbButtonVariant>('solid');
-  readonly disabled = input(false);
-  readonly loading = input(false);
-  readonly styleClass = input<string>();
   readonly pressed = output<Event>();
 
   protected readonly primeSize = computed<'small' | 'large' | undefined>(() => {

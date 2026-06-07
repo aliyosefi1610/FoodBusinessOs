@@ -8,7 +8,7 @@ export const FB_LANGUAGE_STORAGE_KEY = new InjectionToken<string>('FB_LANGUAGE_S
 
 export const FB_DEFAULT_LANGUAGE = new InjectionToken<FbLanguageCode>('FB_DEFAULT_LANGUAGE', {
   providedIn: 'root',
-  factory: () => 'en',
+  factory: () => 'fa',
 });
 
 export const FB_SUPPORTED_LANGUAGES = new InjectionToken<readonly FbLanguage[]>('FB_SUPPORTED_LANGUAGES', {
@@ -18,4 +18,3 @@ export const FB_SUPPORTED_LANGUAGES = new InjectionToken<readonly FbLanguage[]>(
     { code: 'fa', labelKey: 'sharedUi.language.persian', direction: 'rtl' },
   ],
 });
-
